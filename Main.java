@@ -8,10 +8,11 @@ public class Main {
     private static Scanner sc = new Scanner(System.in);
 
     public static void main(String[] args) {
+        // El menu aparece UNA SOLA VEZ al inicio
+        mostrarMenu();
         int opcion = -1;
         while (opcion != 0) {
-            mostrarMenu();
-            opcion = leerInt("Seleccione una opcion: ");
+            opcion = leerInt("\nSeleccione una opcion: ");
             procesarOpcion(opcion);
         }
         System.out.println("Sistema cerrado. Hasta luego.");
@@ -22,13 +23,11 @@ public class Main {
         System.out.println("\n");
         System.out.println("  PLANIFICACION ACADEMICA - SISTEMA UNIVERSITARIO");
         System.out.println("");
-
         System.out.println(" GESTION DE ESTUDIANTES ");
         System.out.println("  1.  Registrar estudiante");
         System.out.println("  2.  Buscar estudiante por ID");
         System.out.println("  3.  Listar todos los estudiantes");
         System.out.println("  4.  Eliminar estudiante");
-
         System.out.println(" GESTION DE MATERIAS ");
         System.out.println("  5.  Crear materia");
         System.out.println("  6.  Agregar prerequisito");
@@ -37,27 +36,22 @@ public class Main {
         System.out.println("  9.  Cancelar inscripcion");
         System.out.println("  10. Mostrar cola de espera");
         System.out.println("  11. Listar materias");
-
         System.out.println(" GESTION DE HORARIOS ");
         System.out.println("  12. Reservar horario en aula");
         System.out.println("  13. Liberar horario");
         System.out.println("  14. Consultar disponibilidad");
         System.out.println("  15. Ver horario de aula");
-
         System.out.println(" RUTAS ENTRE EDIFICIOS ");
         System.out.println("  16. Agregar conexion entre edificios");
         System.out.println("  17. Calcular ruta mas corta");
-
         System.out.println(" REPORTES ACADEMICOS ");
         System.out.println("  18. Registrar nota");
         System.out.println("  19. Ver reporte academico");
         System.out.println("  20. Reporte anterior (atras)");
-
         System.out.println(" DESHACER / REHACER ");
         System.out.println("  21. Deshacer ultima operacion");
         System.out.println("  22. Rehacer ultima operacion");
         System.out.println(" OTROS ");
-        
         System.out.println("  23. Listar facultades");
         System.out.println("  24. Listar aulas");
         System.out.println("  0.  Salir");
